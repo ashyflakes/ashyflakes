@@ -12,4 +12,5 @@ and i'm kinda anxious to work with someone else
 * doing absolutely nothing for no actual reason
 * questioning my life and framework choices
 * trying to deal with my imposter syndrome
+
 and some other things similar to that
