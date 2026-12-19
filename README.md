@@ -1,6 +1,7 @@
 # well hello there
 my nickname is ashyflakes/ashflake
 and, yes, if you've read my profile's description, i am actually just a stupid front-end dev
+(the cat on my pfp is an actual cat of mine, his name is вася (pronounced like vasya))
 
 never worked with someone else before
 since i'm only doing my pet-projects
