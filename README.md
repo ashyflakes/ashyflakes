@@ -1,23 +1,15 @@
-# hey
+# well hello there
+my nickname is ashyflakes/ashflake
+and honestly, i am actually just a stupid front-end dev
 
-i'm just a junior front-end developer.  
-i also make really simple games in Python, and I know a small bit of C.
+never worked with someone else before
+since i'm only doing my pet-projects
+and i'm kinda anxious to work with someone else
 
----
-
-##  things I've learned
-
-### languages
-* HTML
-* CSS
-* TypeScript
-
----
-
-## still learning
-
-* React
-* C
-* Python
-* Java
-* Go
+## my skills are
+* saying that i'm gonna make a website in just 2 hours but burning out and not doing anything
+* staring at the blinking caret in WebStorm cause i forgor
+* doing absolutely nothing for no actual reson
+* questioning my life and framework choices
+* trying to deal with my imposter syndrome
+and some other things similar to that
