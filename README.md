@@ -6,7 +6,7 @@ never worked with someone else before
 since i'm only doing my pet-projects
 and i'm kinda anxious to work with someone else
 
-## my skills are
+## my skills
 * saying that i'm gonna make a website in just 2 hours but burning out and not doing anything
 * staring at the blinking caret in WebStorm cause i forgor what to do
 * doing absolutely nothing for no actual reason
