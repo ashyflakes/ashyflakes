@@ -1,6 +1,6 @@
 # well hello there
 my nickname is ashyflakes/ashflake
-and, yes, if you've read my profile description, i am actually just a stupid front-end dev
+and, yes, if you've read my profile's description, i am actually just a stupid front-end dev
 
 never worked with someone else before
 since i'm only doing my pet-projects
