@@ -9,7 +9,7 @@ and i'm kinda anxious to work with someone else
 ## my skills are
 * saying that i'm gonna make a website in just 2 hours but burning out and not doing anything
 * staring at the blinking caret in WebStorm cause i forgor what to do
-* doing absolutely nothing for no actual reson
+* doing absolutely nothing for no actual reason
 * questioning my life and framework choices
 * trying to deal with my imposter syndrome
 and some other things similar to that
